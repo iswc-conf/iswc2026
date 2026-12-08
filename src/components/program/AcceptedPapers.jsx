@@ -14,6 +14,7 @@ import { visionaryTrack } from "../../data/program/accepted/visionaryTrack";
 import { posters } from "../../data/program/accepted/posters";
 import { demos } from "../../data/program/accepted/demos";
 import LNCS_LOGO from "../../assets/logos/springer_lncs.png";
+import CEUR_LOGO from "../../data/sponsors/OTHER/CEUR.png"
 import SubHeader from "../general/SubHeader";
 
 const PREVIOUS_PROCEEDINGS = "https://link.springer.com/conference/semweb";
@@ -101,6 +102,28 @@ export const AcceptedPapers = () => {
             Proceedings from previous editions of ISWC are available on{" "}
             <ExternalLink href={PREVIOUS_PROCEEDINGS}>SpringerLink</ExternalLink>.
           </p>
+        </div>
+      </section>
+
+            <section className="iswc-proceedings">
+        
+        <img
+          className="iswc-proceedings__logo"
+          src={CEUR_LOGO}
+          alt=""
+          loading="lazy"
+        />
+
+        <div className="iswc-proceedings__text">
+       
+          <p>
+            <b>25th International Semantic Web Conference, Bari, Italy, October 25–29, 2026, Companion Proceedings </b>
+
+            <ul>
+<li><ExternalLink href="https://ceur-ws.org/Vol-4348/" sendReferrer>ISWC 2026 Companion Volume</ExternalLink></li>
+            </ul>
+          </p>
+
         </div>
       </section>
 
